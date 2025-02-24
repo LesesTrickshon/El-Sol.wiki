@@ -1,4 +1,3 @@
-# Sol Alpha 0.1
 # **Sol Alpha 0.1**
 ## *(Pre Release)*
 ---
