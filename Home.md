@@ -1,5 +1,6 @@
 <div align="center">
   <h1>El-Sol Wiki</h1>
+<p>El Sol is a Python 3.10 script made to detect if a Solar Pannle is broken just by using thermal image data.</p>
 </div>
 
 ## Table of all Wiki Pages:
