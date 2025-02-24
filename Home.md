@@ -6,5 +6,4 @@
 ## Table of all Wiki Pages:
 - [README.md](https://github.com/LesesTrickshon/El-Sol/blob/main/README.md)
 - [How to install](https://github.com/LesesTrickshon/El-Sol/wiki/How-to-Install)
-- [El Sol Versions]()
 - [Sol Alpha 0.1]()
