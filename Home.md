@@ -7,3 +7,4 @@
 - [README.md](https://github.com/LesesTrickshon/El-Sol/blob/main/README.md)
 - [How to install](https://github.com/LesesTrickshon/El-Sol/wiki/How-to-Install)
 - [Sol Alpha 0.1](https://github.com/LesesTrickshon/El-Sol/wiki/Sol-Alpha-0.1)
+- [Custom Datasets]()
