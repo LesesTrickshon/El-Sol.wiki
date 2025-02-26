@@ -1,0 +1,2 @@
+# What is Icarus?
+Icarus is a image downloading tool for El Sol. If you want to use a custom dataset with El Sol you can just save all the links to the images with an Web-Scraper and save it the list as a `.cvs`. Now you
