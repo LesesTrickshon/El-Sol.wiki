@@ -45,3 +45,6 @@ touch rating.txt
 mkdir "Train Images" && mkdir Image
 cd ..
 ```
+
+---
+You can also use the installer for linux
